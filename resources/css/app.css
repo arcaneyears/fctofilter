@@ -1,0 +1,32 @@
+/* Общие стили */
+.category-tree,
+.category-tree ul {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+/* Уровни вложенности */
+.category-tree li {
+    padding: 5px 10px;
+    margin: 2px 0;
+    border-left: 2px solid #ddd;
+    position: relative;
+}
+
+/* Красивые отступы для подкатегорий */
+.category-tree li ul li {
+    padding-left: 20px;
+    border-left: 2px solid #ccc;
+}
+
+/* Наведение */
+.category-tree li:hover {
+    background: #f5f5f5;
+    cursor: pointer;
+}
+
+/* Подкатегории немного сжаты */
+.category-tree li ul {
+    margin-left: 10px;
+}
